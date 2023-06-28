@@ -10,7 +10,7 @@ Eventually, we will deploy our app to the Android or Apple store and you'll be a
 
 Like most [Git](https://en.wikipedia.org/wiki/Git) projects, this one will be split into multiple parallel [branches](https://en.wikipedia.org/wiki/Branching_(version_control)). More on branches [here](https://github.com/dubway420/express-accounts-native/issues/7). You now need to create your own branch to work on during this tutorial. Head over to the [branches page(https://github.com/Project-Vulcan/Express-Accounts-React-Native/branches) page for this repository and click the green**New Branch** button in the top right hand corner (highted in red). Put something memorable as the branch name (your own name is fine) and ensure that _Homework_ is the source, then click **create new branch**.
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/8777f52d-0c55-40aa-90a2-89030aa10384)
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/43721202/8daa3ab5-d5e0-4802-ad66-005095ed9296)
 
 You should now see your branch appear in the list. Great job!
 
@@ -20,7 +20,7 @@ You're now going to set up a virtual computer which will provide you with a deve
 
 To create your Codespace, head back over to the [main page](https://github.com/Project-Vulcan/Express-Accounts-React-Native/) for this repository. Ensure you are on your own branch (circled in red) and click the green **<> Code** button in the top right hand corner. Then click the plus (+) button to create your Codespace which should open up a new tab. When it is loaded, move on to the next section.
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/f82798d8-ed91-4c8e-90ed-d6fe10c058c6)
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/43721202/000da2af-52b5-4106-bb34-27c5d10b29dc)
 
 # Codespaces Familiarisation
 
