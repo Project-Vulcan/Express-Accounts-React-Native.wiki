@@ -30,5 +30,5 @@ The IDE is split into several panels. On the left is the navigation pane (red) w
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/f9ad4b7a-c171-456a-a8c9-82d8cfd46365)
 
-Below the editor panel is the terminal
+Below the editor panel is the terminal which allows us to interact with the virtual computer that is behind our Codespace. This computer is running the [Ubuntu Linux](https://www.howtogeek.com/763775/what-is-ubuntu/) and you can interact with the terminal as you would with the [command line on most other Linux computers](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview). 
 
