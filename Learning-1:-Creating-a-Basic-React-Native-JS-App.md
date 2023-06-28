@@ -24,5 +24,11 @@ To create your Codespace, head back over to the [main page](https://github.com/P
 
 # Codespaces Familiarisation
 
+What you should now be presented with is called an [integrated development environment](https://en.wikipedia.org/wiki/Integrated_development_environment) (IDE) which provides all of the tools we need to read, write and edit our [source code](https://www.ionos.co.uk/digitalguide/websites/web-development/source-code-explained-definition-examples/) which allows our app to work. 
 
+The IDE is split into several panels. On the left is the navigation pane (red) which has several buttons which control the panel to the right (green) which by default displays the file tree. This contains all of the files and folders within our project, but currently there is only one - the licence file - which if clicked on will be displayed in the editor panel (blue). This panel is where will be doing most a large part of our work.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/f9ad4b7a-c171-456a-a8c9-82d8cfd46365)
+
+Below the editor panel is the terminal
 
