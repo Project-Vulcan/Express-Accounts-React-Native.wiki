@@ -30,5 +30,82 @@ The IDE is split into several panels. On the left is the navigation pane (red) w
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/f9ad4b7a-c171-456a-a8c9-82d8cfd46365)
 
-Below the editor panel is the terminal which allows us to interact with the virtual computer that is behind our Codespace. This computer is running the [Ubuntu Linux](https://www.howtogeek.com/763775/what-is-ubuntu/) and you can interact with the terminal as you would with the [command line on most other Linux computers](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview). 
+## The Terminal
+
+Below the editor panel is the terminal (yellow) which allows us to interact with the virtual computer that is behind our Codespace. This computer is running the [Ubuntu Linux](https://www.howtogeek.com/763775/what-is-ubuntu/) and you can interact with the terminal as you would with the [command line on most other Linux computers](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview). 
+
+The terminal allows us to enter instructions to the computer, but also allows the computer to output information to us. The bottom line of the terminal is called the command prompt and allows us to enter instructions which are executed by the operating system. If you are unfamiliar with a command line interface, you might want to have a mess around with it for a bit. Here are some commands which are commonly used:
+
+`ls` - list the files in the current directory
+
+`pwd` - return the current directory
+
+`mkdir <dir_name>` - make a directory with the name _<dir_name>_
+
+`cd <dir_name>` - change to a directory with the name _<dir_name>_
+
+# Installing The Software we Need
+
+We're going to install some software on our Codespace virtual computer which will allow us to develop and test our app. If you have been experimenting with the commands above, you might be in another directory to the one we started in. If so, go back there by entering the following command in the prompt:
+
+`cd /workspaces/Express-Accounts-React-Native`
+
+Now, to install the software we need, we are going to use a [package manager](https://en.wikipedia.org/wiki/Package_manager) called [npm](https://www.npmjs.com/). A package manager is just a piece of software which allows us to manage the installation of other software and npm is specialised around JavaScript packages (which we will be using a lot in this project).
+
+The software package which we will install here is called [create-react-native-app](https://www.npmjs.com/package/create-react-native-app) and as the name suggests allows us to make a simple app using the react native framework. Enter the following line in the command prompt to install it:
+
+`npm install create-react-native-app`
+
+When that's done, move onto the next section.
+
+# Creating our First App
+
+With the aforementioned software installed, we can actually make a simple app from a template very easily. Enter the following command into the prompt:
+
+`npx create-react-native-app`
+
+You should now see a prompt asking you to enter a name for your app. Lets call it **homework1**.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/6ded881a-c025-44e7-a9b3-3d6e658a44ca)
+
+Next, you should select the option to create an app from template.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/505775f5-3d08-44c1-98f1-57d194f31d31)
+
+Scroll down to the _with-tab-navigation_ option and select it. 
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/8cfa6a66-0b65-4dd8-a233-4f768dc83578)
+
+Once you press enter, you might want to go get a cup of tea or coffee, because this takes a while. When it is done, a message similar to the following should appear:
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/1c8b613f-1e03-403e-9ecd-2b14081a5bb9)
+
+# Testing our App
+
+Now that we have created the app, let's test it out on our devices. The first thing we want to do is move into the folder that we just created our app in. On the terminal command prompt, enter the following:
+
+`cd homework1`
+
+Now we are in the app directory, we can start a testing server by entering the following command:
+
+`yarn start --tunnel`
+
+If a message pops up asking you to install something to use tunnels, press the Y key to accept. Eventually you should see a message as follows which includes a QR code:
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/789006ad-e6fd-4686-b821-d2c3db6c4bcf)
+
+
+Now how do we load the app up on our mobile devices? It depends:
+
+- If you are using an Android device, load the Expo Go app that we installed at the start of this tutorial. There should be a **scan QR code** option on the main page. Press this and then scan the QR code that's now on the terminal.
+- If you are using an Apple device, simply open your camera app and scan the QR code.
+
+Once you've done one of these, you should see the app load up on your phone. If it looks anything like this, then congratulations! You have created your first app!
+
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ec1ba43c-1a7d-4515-b6ad-ed8e79cf020a" width="250" height="400">
+
+There's not much to do or look at - just two buttons at the bottom which changes the page between the _Home_ and _Settings_ pages. That's it for this lesson! 
+
+
+
 
