@@ -22,4 +22,6 @@ Through the development of this app, you will gain the following skills:
 
 ## Homework Assignments
 
-https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App 
+You can learn how to build this app from scratch by following these homework assignments. 
+
+[Lesson 1 - Creating a Basic App](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App)
