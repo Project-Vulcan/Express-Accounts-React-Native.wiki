@@ -58,4 +58,36 @@ This file might look extremely confusing at this point but don't worry - we'll g
 
 # So how do we change things?
 
-Right, so we said earlier on we are going to focus on the front-end in this session, namely our colour-scheme. So lets change some colours in our app. Currently the background colour
+Right, so we said earlier on we are going to focus on the front-end in this session, namely our colour-scheme. So lets change some colours in our app. Currently the background colour is the default (white), shall we change it to something else? Take a look at line 8 in App.js: this is where we define a _View_ element (which is just a box that encapsulates the screen). Within the opening statement there is the _style_ definition: this is everything after the **style={{...** keywords and bracket. Currently this line should read:
+
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>`
+
+Don't worry about `flex` is all about at the moment. The `justifyContent` and `alignItems` definitions are just saying that we want the contents of this View to be centrally placed.
+
+Lets say we want the background to be red instead of white. In that case, we'd add `backgroundColor: "red"` to the end of the statement within the double curly brackets. Make sure you add a comma after the last declaration. The line should now be as follows:
+
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "red" }}>`
+
+If you have the app loaded on your device and you are on the Home tab, you should see the background colour change to a bright red (you might need to press a refresh button on the drop down screen of your device).
+
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/76ef17ba-90a2-44d2-8244-a5b35470c111" width="1200" height="250">
+
+Congratulations! You have just made your first edit to an app! This is really quite an impressive milestone. Now, shall we make another? Your challenge now is to change the `backgroundColor` of the Settings screen to `"yellow"`. Can you figure out how to do it? If you get stuck, you take a look at the screenshot of my Codespace above.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/91210c8c-796a-412e-84f8-e60d8c720b24)
+
+If the screens of your app now look like that above image, then good job! You are well on your way to becoming a front-end developer.
+
+# A word about colours in JavaScript
+
+In the above example, we changed the colours of the background of two screens using named colours (red and yellow). We can change the colour of everything in our app and we have a wide range of colours to choose from. I've included a few that we can define by name in the image below:
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/c2f4ed06-dbe2-4871-8448-edfb2cc84c43)
+
+There are over 16 million colours to chose from in JavaScript, but most of them do not have names. For most of them, we need to use a Hex code. You can generate a Hex code for any colour you want using the tool [here](https://casesandberg.github.io/react-color/). To use a Hex code to define a colour in our app, simply replace the name, for e.g. `"red"` with `"#ff0000"`.
+
+Have a mess around try changing the colours around for the screens.
+
+# Advanced challenges (optional)
+  
+
