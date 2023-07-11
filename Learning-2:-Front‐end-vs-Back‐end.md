@@ -90,4 +90,9 @@ Have a mess around try changing the colours around for the screens.
 
 # Advanced challenges (optional)
   
+If you are looking for another challenge, you could try one of the following:
 
+- Change the colour of the text. 
+- Add another screen.
+
+See you in the next assignment!
