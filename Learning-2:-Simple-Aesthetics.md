@@ -42,4 +42,20 @@ After a short while you should see a QR code pop up which can be scanned with yo
 
 It's a bit dull isn't it? Mostly plain white with some black text. Do you think we change chose some better colours?
 
-# How do we change things?
+# How does the app actually work?
+
+Take a look at the file tree on the left and select the **App.js** file. You should see it open in the editor pane to the right. This file contains the guts of our application and defines what it does and how it looks. Later on we might expand our app over several files, but right now this is the main one.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/07b0186b-a961-4113-8ee4-51dd95bd5564)
+
+This file might look extremely confusing at this point but don't worry - we'll go through it all and you don't have to understand it completely at this point. App.js roughly broken down as follows:
+
+- **Import statements (top/blue)** - this is where we bring in any tools that are available in the React Native ecosystem. For example, a textbox exists in thousands of apps that already exist, we don't need to implement it from scratch. There are thousands of tools out there that we can import.
+
+- **Screen functions (middle/yellow)** - have you noticed that our app has two screens (or pages) called _Home_ and _Settings_? You can switch between them by pressing the tabs at the bottom of app screen. Currently, they are both a single word with black text on a black background. They are defined by the two blocks of code that start with the _function_ keyword.
+
+- **Navigator and app export (bottom/red)** - this block of code has a dual function. Firstly, it bundles the two screens defined above into a system that the user can use for navigation i.e. pressing the buttons at the bottom of screen. Secondly, it packages the app as a whole and _exports_ it so that it can be turned into a functioning application (don't worry about this!).
+
+# So how do we change things?
+
+Right, so we said earlier on we are going to focus on the front-end in this session, namely our colour-scheme. So lets change some colours in our app. Currently the background colour
