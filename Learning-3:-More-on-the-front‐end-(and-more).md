@@ -21,7 +21,10 @@ The final thing we need to do is sync our "local" changes (i.e. those on our Cod
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/6ff2388e-ec07-40fa-82a5-ef89d2068fe6)
 
-At this point, you can pop over to the GitHub page for your branch and see the changes there. Should you ever wish to come back to this point in your progress, you can _checkout_ the commit you just made.
+At this point, you can pop over to the GitHub page for your branch and see the changes there. Should you ever wish to come back to this point in your progress, you can _checkout_ the commit you just made. In addition, you can click the _Discard Changes_ button on any file to revert it to the latest commit, essentially resetting any progress. 
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/a2938c20-76f5-4d19-b26b-8e966dcd1362)
+
 
 # Creating a stylesheet
 
@@ -49,7 +52,7 @@ This creates a blank stylesheet file, we now need to populate it with some style
 
 Now head over to `styles.js` and pick an empty line between `export const styles = StyleSheet.create({` and `})`. On this line, enter a name for our style: I recommend `homeSscreen`. Make a space, then a colon (`:`) then another space, then paste the style definition you copied from `App.js`. Place a comma (`,`), make a few more empty lines below this, then repeat the process for the style definition within the `SettingsScreen` function - I recommend calling it `settingsScreen`.
 
-I wanted you to try doing this yourself without just copy & pasted something I have done. However, you can check if you have done it correctly by comparing against my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/styles.js). Do you see how I style my style file? I break each term into a different line and use regular indentation. This is just to make it easier to read and edit. You can style your stylesheet anyway you want, but try your best to be *clear* and *consistent* especially with indentation.
+I wanted you to try doing this yourself without just copy & pasted something I have done. However, you can check if you have done it correctly by comparing against my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/Learning3/styles.js). Do you see how I style my style file? I break each term into a different line and use regular indentation. This is just to make it easier to read and edit. You can style your stylesheet anyway you want, but try your best to be *clear* and *consistent* especially with indentation.
 
 # Using the stylesheet
 
@@ -61,10 +64,28 @@ Now, replace the style definition you copy & pasted with the `HomeScreen` functi
 
 `styles.homeScreen` 
 
-If you called the style something different, then replace `homeScreen` with that. After you type `styles.` it should give you suggestions. Repeat the same process for the `SettingsPage`.
+If you called the style something different, then replace `homeScreen` with that. After you type `styles.` it should give you suggestions. Repeat the same process for the `SettingsPage`. If all has gone to plan, the app on your device should not change in appearance at all, as all you have done is move the style definition to another file. If you want to double check you are on the right track, you can see my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/Learning3/App.js).
+
+It would certainly be worth making another git commit at this point. You've added one file (`styles.js`) and edited another (`App.js`) so make sure they are both _staged_, write another Commit message, hit the `✔ Commit` button and then Sync. At this point, you could have a mess around with the styles defined within `styles.js` to change some things. You could even define another style and assign it to one of the `<Text>` elements perhaps. Remember that now you have committed your changes, you can revert them at any time as explained previously in this assignment. 
+
+# Advanced challenge
+
+Make the Home screen look like the following image. Hint: you need to make a _style_ definition within the `<Text>` element. You might find some help on what to put in the style definition [here](https://reactnative.dev/docs/stylesheet).
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/66f0bc46-c61b-413f-a164-10d641e48c1a)
 
 # Summary
 
-What's the point for all this?
+In this assignment, you have learned to move style definitions to a a separate, dedicated file. You might also have been introduced to making commits using Git.
+
+So what's the point for all this? Why move styles to a different file? Well there are several reasons:
+
+- **Tidiness** - App.js looks a bit cleaner and less cluttered now. Now image this file when we have maybe tens or hundreds of styles. It makes both our app file and style file easier to read and edit.
+
+- **Reusability** - we might want to use the same style definition in several elements. For example, we might want several screens or text components to look similar. By defining a common style in `styles.js` we can make reference to it in several components throughout or app.
+
+- **Collaboration** - we might get to a stage where several team members are working closely on an app. Having our overall _app functionality_ and _styles_ separated allows them to be worked on in parallel without conflict.
+
+See you in the next assignment.
 
 
