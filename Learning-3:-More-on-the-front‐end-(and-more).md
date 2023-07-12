@@ -72,7 +72,9 @@ It would certainly be worth making another git commit at this point. You've adde
 
 Make the Home screen look like the following image. Hint: you need to make a _style_ definition within the `<Text>` element. You might find some help on what to put in the style definition [here](https://reactnative.dev/docs/stylesheet).
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/66f0bc46-c61b-413f-a164-10d641e48c1a)
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/66f0bc46-c61b-413f-a164-10d641e48c1a" width="250" height="400">
+
+
 
 # Summary
 
