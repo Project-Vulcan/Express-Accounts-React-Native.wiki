@@ -1,8 +1,8 @@
 # Introduction
 
-In this assignment, we are going to do some more work on the front-end of our app - we're going to be making a button which can be toggled "on" and "off". This will involve taking a step back from the very front-end of our app and will involve a bit of coding logic. We're also going to create a new JavaScript file called `styles.js` which will store stylistic parameters for us which we can use throughout the app. Finally, we will introduce a more back-end concept called "state" which acts like the short-term memory of the app.
+In this assignment, we are going to do some more work on the front-end of our app. We're going to create a new JavaScript file called `styles.js` which will store stylistic parameters which we can use throughout the app. 
 
-There's a lot in this homework and it can be a lot to take in. I've broken it down into segments which can be done in isolation. If you feel a bit overwhelmed, take a break and try the next segment. Any problems, give me a shout on WhatsApp or create an [issue](https://github.com/Project-Vulcan/Express-Accounts-React-Native/issues) linking here.
+Any problems, give me a shout on WhatsApp or create an [issue](https://github.com/Project-Vulcan/Express-Accounts-React-Native/issues) linking here.
 
 # Git commit
 Before we get started with this homework, we are going to commit out work from the [previous session](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-2:-Front%E2%80%90end-vs-Back%E2%80%90end). It is good practice to make a commit after reaching a significant milestone or segment of progress (like completely a homework). You can make them as often or as infrequently as you like, but it's good to keep a regular schedule.
@@ -33,6 +33,30 @@ and
 
 `<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "yellow"}}>`
 
-What if instead of defining the _style_ inside the element, we define it elsewhere and just make reference to it here? We could define our _styles_ in a block here in `App.js` or we could put them in a separate file. What's 
+What if instead of defining the _style_ inside the element, [we define it elsewhere and just make reference to it here](https://medium.com/mindorks/everything-to-know-about-styling-in-react-native-7e30aed53ad)? We could define our _styles_ in a [block here](https://reactnative.dev/docs/stylesheet) in `App.js` or we could put them in a separate file. Lets do the latter - create a file in the folder of your app called `styles.js` (it should be right along App.js). Copy & paste the following into this file:
+
+```
+import {StyleSheet} from "react-native"
+
+export const styles = StyleSheet.create({
+
+
+})
+```
+This creates a blank stylesheet file, we now need to populate it with some styles. Luckily we have two ready made which we can place straight in. Highlight and copy the style definition within the `HomeScreen` function. Include everything within the first set of curly brackets `{}`.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/8647da27-d3c3-4b7f-a5bf-fcc0c46d5bb0)
+
+Now head over to `styles.js` and pick an empty line between `export const styles = StyleSheet.create({` and `})`. On this line, enter a name for our style: I recommend `homeSscreen`. Make a space, then a colon (`:`) then another space, then paste the style definition you copied from `App.js`. Place a comma (`,`), make a few more empty lines below this, then repeat the process for the style definition within the `SettingsScreen` function - I recommend calling it `settingsScreen`.
+
+I wanted you to try doing this yourself without just copy & pasted something I have done. However, you can check if you have done it correctly by comparing against my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/styles.js). 
+
+# Using the stylesheet
+
+Now lets use our style sheet in our app
+
+# Summary
+
+What's the point for all this?
 
 
