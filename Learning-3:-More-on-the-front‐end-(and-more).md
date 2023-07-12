@@ -25,8 +25,14 @@ At this point, you can pop over to the GitHub page for your branch and see the c
 
 # Creating a stylesheet
 
-In the [previous homework](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-2:-Front%E2%80%90end-vs-Back%E2%80%90end#so-how-do-we-change-things), we made some stylistic changes by altering lines `8` and `16` of `App.js`. In that example, the style definition was defined within 
+In the [previous homework](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-2:-Front%E2%80%90end-vs-Back%E2%80%90end#so-how-do-we-change-things), we made some stylistic changes by altering lines `8` and `16` of `App.js`. In that example, the style was defined within the element definition as per something like:
 
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "red"}}>`
 
+and 
+
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "yellow"}}>`
+
+What if instead of defining the _style_ inside the element, we define it elsewhere and just make reference to it here? We could define our _styles_ in a block here in `App.js` or we could put them in a separate file. What's 
 
 
