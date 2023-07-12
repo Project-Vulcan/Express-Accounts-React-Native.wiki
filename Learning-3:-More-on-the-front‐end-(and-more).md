@@ -49,11 +49,19 @@ This creates a blank stylesheet file, we now need to populate it with some style
 
 Now head over to `styles.js` and pick an empty line between `export const styles = StyleSheet.create({` and `})`. On this line, enter a name for our style: I recommend `homeSscreen`. Make a space, then a colon (`:`) then another space, then paste the style definition you copied from `App.js`. Place a comma (`,`), make a few more empty lines below this, then repeat the process for the style definition within the `SettingsScreen` function - I recommend calling it `settingsScreen`.
 
-I wanted you to try doing this yourself without just copy & pasted something I have done. However, you can check if you have done it correctly by comparing against my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/styles.js). 
+I wanted you to try doing this yourself without just copy & pasted something I have done. However, you can check if you have done it correctly by comparing against my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/styles.js). Do you see how I style my style file? I break each term into a different line and use regular indentation. This is just to make it easier to read and edit. You can style your stylesheet anyway you want, but try your best to be *clear* and *consistent* especially with indentation.
 
 # Using the stylesheet
 
-Now lets use our style sheet in our app
+Now lets use our style sheet in our app. Head back over to `App.js` and _import_ the stylesheet by adding the following line of code after the existing import statements (should be around line 5).
+
+`import { styles } from "./styles"`
+
+Now, replace the style definition you copy & pasted with the `HomeScreen` function with the following:
+
+`styles.homeScreen` 
+
+If you called the style something different, then replace `homeScreen` with that. After you type `styles.` it should give you suggestions. Repeat the same process for the `SettingsPage`.
 
 # Summary
 
