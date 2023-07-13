@@ -4,9 +4,9 @@ This is one more homework focusing on the front-end before we move only other th
 
 So what will we be learning about in this homework? We're going to be learning about what is probably the most technical aspect of front-end development. We're going to be looking at three things in particular:
 
-1. **Placement** - how items are placed within the space of the app i.e. left, right, centre, top and bottom etc.
-2. **Margins** - a sort of empty space around components
-3. **Padding** - often confused with margins, this is an empty space _within_ components
+- **Placement** - how items are placed within the space of the app i.e. left, right, centre, top and bottom etc.
+- **Margins** - a sort of empty space around components
+- **Padding** - often confused with margins, this is an empty space _within_ components
 
 Lets tackle them one by one.
 
