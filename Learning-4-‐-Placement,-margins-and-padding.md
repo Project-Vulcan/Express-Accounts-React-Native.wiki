@@ -30,7 +30,7 @@ With your Codespace up and running and after [navigating to the directory of you
 
 [Load up the app on your device](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App#testing-our-app) and you should now see a very different display to before. If it doesn't quite work on your device, you can also simulate this app in your browser [here](https://reactnative.dev/docs/layout-props?language=javascript).
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/fe1f4df0-66d8-44f3-b324-bc6625f87aee)
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/fe1f4df0-66d8-44f3-b324-bc6625f87aee" width="250" height="400">
 
 What you are seeing is a screen split into two main components:
 
