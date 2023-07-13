@@ -22,8 +22,18 @@ justifyContent: 'flex-start'/'flex-end'/'center'/'space-between'/'space-around'/
 alignItems: 'flex-start'/'flex-end'/'center'/'stretch'/'baseline',
 direction: 'inherit', 'ltr', 'rtl',
 flexWrap: 'nowrap'/'wrap'/'wrap-reverse'
-
 ```
 
+For each of `flexDirection`, `justifyContent`, `alignItems`, `direction` and `flexWrap`, I have listed the options you can specify for it delineated by a forward-slash (`/`). What do they all do/mean? Well, it would be too much to explain them all here and to be honest I can never remember (neither should you be expected to). It would be best instead to demonstrate what they do through a mock-up app. At this point, it is worth ensuring you have done a [Git Commit](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit) following homework assignment 3.
+
+With your Codespace up and running and after [navigating to the directory of your app, start the development server with the appropriate command](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App#testing-our-app). Now, open up `App.js` and replace the contents of it with the contents of [this file](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/Learning4/PlacementApp.js). Don't worry about losing your work or it being overwritten - it's saved on GitHub, remember?
+
+[Load up the app on your device](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App#testing-our-app) and you should now see a very different display to before. If it doesn't quite work on your device, you can also simulate this app in your browser [here](https://reactnative.dev/docs/layout-props?language=javascript).
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/fe1f4df0-66d8-44f3-b324-bc6625f87aee)
+
+What you are seeing is a screen split into two main components:
+
+- **Top-half** shows a `<View>` component with three squares inside, each representing a 
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
