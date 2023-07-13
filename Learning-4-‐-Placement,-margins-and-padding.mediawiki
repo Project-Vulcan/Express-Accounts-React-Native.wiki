@@ -8,4 +8,20 @@ So what will we be learning about in this homework? We're going to be learning a
 2. **Margins** - a sort of empty space around components
 3. **Padding** - often confused with margins, this is an empty space _within_ components
 
+Lets tackle them one by one.
+
+# Placement
+
+As the name suggests, this is all about how components are placed in relation to one another in our app. The placement of items in a view are controlled with a number of style parameters with the main ones listed below:
+
+```
+flexDirection: 'row'/'row-reverse'/'column'/'column-reverse',
+justifyContent: 'flex-start'/'flex-end'/'center'/'space-between'/'space-around'/'space-evenly',
+alignItems: 'flex-start'/'flex-end'/'center'/'stretch'/'baseline',
+direction: 'inherit', 'ltr', 'rtl',
+flexWrap: 'nowrap'/'wrap'/'wrap-reverse',
+
+```
+
+
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
