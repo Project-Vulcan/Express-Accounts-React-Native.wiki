@@ -14,8 +14,8 @@ Lets tackle them one by one.
 
 As the name suggests, this is all about how components are placed in relation to one another in our app. The placement of items in a view are controlled with a number of style parameters with the main ones listed below:
 
-```
 
+```
 flexDirection: 'row'/'row-reverse'/'column'/'column-reverse',
 justifyContent: 'flex-start'/'flex-end'/'center'/'space-between'/'space-around'/'space-evenly',
 alignItems: 'flex-start'/'flex-end'/'center'/'stretch'/'baseline',
