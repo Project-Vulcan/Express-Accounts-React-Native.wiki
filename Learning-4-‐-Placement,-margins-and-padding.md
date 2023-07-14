@@ -80,4 +80,7 @@ Hopefully, your app should now look similar to the image below:
 
 <img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ace95f1a-2181-4c1d-bb52-1dac4d0b8b82" width="250" height="400">
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
+It would be worth at this point **exploring** and **experimenting** with modifying the code you just added. Try commenting out some of the parameters or changing their value or type. You could change the _padding_ or _margin_ to _Horizontal_ or _Vertical_, or just on one side as shown in the image below. You could change the _fontSize_ or even change the text _A_ to something else/more.  Remember that altering these values changes the layout of the contents of the `Square` (i.e. the text), not the placement of the squares themselves. To change that, we can press the buttons on the app or more permanently change the placement of the squares by overwriting the options in `hookedStyles` (see [lines 40 to 46](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/edb6a51e24e8ce63a64a535b79d1b951fbd2cb96/Learning4/PlacementApp.js#L40C9-L40C22).
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/4e90ab33-f5d3-496f-afef-fbef6a3377b1)
+
