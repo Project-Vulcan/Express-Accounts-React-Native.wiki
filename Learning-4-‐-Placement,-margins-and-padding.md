@@ -56,6 +56,24 @@ We should keep this demonstration app as reference and come back to it any time 
 
 # Margins and Padding
 
-These options are closely related so we will discuss them together. Lets demonstrate how it works by modifying our demonstration app that we've created. In `App.js`, head to the definition of the 
+These options are closely related so we will discuss them together. Lets demonstrate how it works by modifying our demonstration app that we've created. In `App.js`, head to where we define the `Square` components - it starts around [line 184](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/edb6a51e24e8ce63a64a535b79d1b951fbd2cb96/Learning4/PlacementApp.js#L184). Start by adding a `<Text>`components within the `<View>` as shown in code snippet below. The only style parameter we are defining is a _fontSize_ of 50. This text component will just consist of the letter A as shown. Then proceed by changing the style definition of our `<View>` component: begin by commenting out lines 187 & 188 (the fixed _height_ and _width_ of the square) then add a _margin_ of 15 and a _padding_ in the _horizonal_ direction of 20. We also want to ensure that 
+
+```
+const Square = () => (
+  <View
+    style={{
+      // width: 100,
+      // height: 100,
+      margin: 15, 
+      paddingHorizontal: 20,
+      alignItems: 'center',
+      backgroundColor: randomHexColor()
+    }}>
+
+    <Text style={{fontSize: 50}}>A</Text>
+  </View>
+);
+
+```
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
