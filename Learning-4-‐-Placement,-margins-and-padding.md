@@ -54,4 +54,8 @@ flexWrap: 'nowrap'
 
 We should keep this demonstration app as reference and come back to it any time we need a specific placement layout. It might be also worth bookmarking [this page](https://reactnative.dev/docs/layout-props?language=javascript). 
 
+# Margins and Padding
+
+These options are closely related so we will discuss them together.
+
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
