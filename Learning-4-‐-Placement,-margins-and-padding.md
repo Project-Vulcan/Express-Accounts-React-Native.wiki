@@ -56,6 +56,6 @@ We should keep this demonstration app as reference and come back to it any time 
 
 # Margins and Padding
 
-These options are closely related so we will discuss them together.
+These options are closely related so we will discuss them together. Lets demonstrate how it works by modifying our demonstration app that we've created. In `App.js`, head to the definition of the 
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
