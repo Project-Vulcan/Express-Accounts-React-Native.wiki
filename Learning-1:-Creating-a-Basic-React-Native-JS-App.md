@@ -102,7 +102,7 @@ Now how do we load the app up on our mobile devices? It depends:
 
 Once you've done one of these, you should see the app load up on your phone. If it looks anything like this, then congratulations! You have created your first app!
 
-<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ec1ba43c-1a7d-4515-b6ad-ed8e79cf020a" width="250" height="400">
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ec1ba43c-1a7d-4515-b6ad-ed8e79cf020a" width="250" height="400" align = "centre">
 
 There's not much to do or look at - just two buttons at the bottom which changes the page between the _Home_ and _Settings_ pages. That's it for this lesson! 
 
