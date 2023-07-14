@@ -45,10 +45,10 @@ From the settings shown in the image, if we wanted our style to look like this w
 <br/>
 <br/>
 ```
-flexDirection: 'column'
-justifyContent: 'space-around'
-alignItems: 'center'
-direction: 'inherit'
+flexDirection: 'column',
+justifyContent: 'space-around',
+alignItems: 'center',
+direction: 'inherit',
 flexWrap: 'nowrap'
 ```
 
