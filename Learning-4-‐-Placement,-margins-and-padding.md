@@ -34,6 +34,24 @@ With your Codespace up and running and after [navigating to the directory of you
 
 What you are seeing is a screen split into two main components:
 
-- **Top-half** shows a `<View>` component with three squares inside, each representing a 
+- The **top-half** shows a `<View>` component with three squares inside, each representing a sub-component. You can see this component defined from about [line 63](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/edb6a51e24e8ce63a64a535b79d1b951fbd2cb96/Learning4/PlacementApp.js#L63C3-L63C61) to [line 71](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/edb6a51e24e8ce63a64a535b79d1b951fbd2cb96/Learning4/PlacementApp.js#L71).
+- The **bottom-half** gives a series of five buttons which allow us to cycle through the possible options for each of the parameters mentioned above. There's also buttons allowing us to add or remove squares.
+
+Have a mess around with these buttons and see what effect it has on the placement of the squares in the above `<View>`. Try and understand how each option for each parameter works. I have had a mess with it for a while and I still don't really understand what most of them do. I really hope someone can! Ultimately, it doesn't really matter if we fully understand it, what matters is that we can **get what we want**. For example, what if we want the components in a vertical column, horizontally centred with some space between each one?
+
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/c6e8017b-def8-4e6d-af1f-9026300f4e38" width="250" height="400">
+
+From the settings shown in the image, if we wanted our style to look like this we'd set the definition as:
+<br/>
+<br/>
+```
+flexDirection: 'column'
+justifyContent: 'space-around'
+alignItems: 'center'
+direction: 'inherit'
+flexWrap: 'nowrap'
+```
+
+We should keep this demonstration app as reference and come back to it any time we need a specific placement layout. It might be also worth bookmarking [this page](https://reactnative.dev/docs/layout-props?language=javascript). 
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/ff41cefa-1448-43f1-8d29-5e08800c9d91)
