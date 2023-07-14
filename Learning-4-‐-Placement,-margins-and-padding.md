@@ -84,3 +84,10 @@ It would be worth at this point **exploring** and **experimenting** with modifyi
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/4e90ab33-f5d3-496f-afef-fbef6a3377b1)
 
+# Summary 
+
+You've learned a lot about the front-end of app development in this homework. You've learned how to control the placement of components within **parent** component (such as a `<View>`). You've also learned about _margin_ and _padding_ as a way of changing the size and shape of components. I highly recommend making a git commit at this point with a clear commit message. If we ever get stuck with layouts in the future, we can always checkout this stage to do some experimentation and figure out what set of parameters we need.
+
+We're just about done with the front-end for this series of homework assignments. Obviously, there is lots more we could consider and perhaps you could explore it more elsewhere on the internet, but I think we have the fundamentals covered here. In the next few homework assignments, we will explore some topics more on the back-end of app development.
+
+See you in the next one!
