@@ -19,3 +19,15 @@ As you can imagine, these two concepts are very related. In fact, the latter is 
 
 In the first few homework assignments, we developed a simple app and made some changes before you committed these changes to the remote repository. In [assignment 4](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-4:-Placement,-margins-and-padding) we overwrote most of those changes and made a very different app. As I recommended in the [summary of the last assignment](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-4:-Placement,-margins-and-padding#summary), I strongly recommend saving your charges at this point by making a [Git commit](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit) as we discussed how to do in homework assignment 3. Once you've done that, we need to go back to how the app was at the [end of homework assignment 3](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#summary). Don't worry if you didn't do the Advanced bit. Now, we could just go and copy & paste some code from the repository pages, but this is actually a great opportunity to learn how to _checkout_ an earlier commit. So lets do that.
 
+Start by loading up your Codespace and then entering the following command into the terminal:
+
+`git log`
+
+This should give you a summary of the git history of your branch. If you've been following my recommendations of when to make commits, your summary should look something like this:
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/55db5aed-07e0-4696-9d8d-a427ac2f9b07)
+
+You should see three or four commit summaries: 
+
+1. The _Initial commit_ of this branch which I have highlighted in yellow. All branches have this, it just signifies their start.
+2. The _first commit_ you made during [homework assignment 3](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit)
