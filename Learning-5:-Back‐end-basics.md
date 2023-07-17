@@ -25,9 +25,17 @@ Start by loading up your Codespace and then entering the following command into 
 
 This should give you a summary of the git history of your branch. If you've been following my recommendations of when to make commits, your summary should look something like this:
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/55db5aed-07e0-4696-9d8d-a427ac2f9b07)
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/28f0479b-1ed3-43d6-a2c4-feb8eafa6a37)
 
 You should see three or four commit summaries: 
 
-1. The _Initial commit_ of this branch which I have highlighted in yellow. All branches have this, it just signifies their start.
-2. The _first commit_ you made during [homework assignment 3](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit)
+1. The _Initial commit_ of this branch which I have highlighted in yellow. All branches have this, it just signifies their start. Highlighted in green. 
+2. The _first commit_ you made during [homework assignment 3](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit). Highlighted in yellow. 
+3. Hopefully you made a _second commit_ after moving the style definitions to a [separate file](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#using-the-stylesheet). Highlighted in blue.
+4. A _third commit_ made at the end of the [last homework](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-4:-Placement,-margins-and-padding). Highlighted in red.
+
+We want to go back to the second commit. Every commit has a unique code which I have underlined here in purple. You need to copy this to your clipboard. BTW if you have missed this commit, don't worry - just copy the code for the first commit instead. Now, type the following command into the terminal:
+
+`git checkout <commit code>`
+
+Replace `<commit code>` with your copy & pasted commit code as explained above. Once you have entered this, you should see a message explaining what has just happened. Take a look at `App.js` and you'll see it looks exactly as it did back in homework assignment 3.
