@@ -60,13 +60,13 @@ This file might look extremely confusing at this point but don't worry - we'll g
 
 Right, so we said earlier on we are going to focus on the front-end in this session, namely our colour-scheme. So lets change some colours in our app. Currently the background colour is the default (white), shall we change it to something else? Take a look at line 8 in App.js: this is where we define a _View_ element (which is just a box that encapsulates the screen). Within the opening statement there is the _style_ definition: this is everything after the **style={{...** keywords and bracket. Currently this line should read:
 
-`<View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>`
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center"}}>`
 
 Don't worry about `flex` is all about at the moment. The `justifyContent` and `alignItems` definitions are just saying that we want the contents of this View to be centrally placed.
 
 Lets say we want the background to be red instead of white. In that case, we'd add `backgroundColor: "red"` to the end of the statement within the double curly brackets. Make sure you add a comma after the last declaration. The line should now be as follows:
 
-`<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "red" }}>`
+`<View style={{ flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "red"}}>`
 
 If you have the app loaded on your device and you are on the Home tab, you should see the background colour change to a bright red (you might need to press a refresh button on the drop down screen of your device).
 
