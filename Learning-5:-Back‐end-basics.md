@@ -38,4 +38,4 @@ We want to go back to the second commit. Every commit has a unique code which I 
 
 `git checkout <commit code>`
 
-Replace `<commit code>` with your copy & pasted commit code as explained above. Once you have entered this, you should see a message explaining what has just happened. Take a look at `App.js` and you'll see it looks exactly as it did back in homework assignment 3.
+Replace `<commit code>` with your copy & pasted commit code as explained above. Once you have entered this, you should see a message explaining what has just happened. Take a look at `App.js` and you'll see it looks exactly as it did back in homework assignment 3. Well done, you just learned a very important skill
