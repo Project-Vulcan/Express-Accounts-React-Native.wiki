@@ -8,9 +8,14 @@ In this homework, we will be moving towards the back-end of software development
 
 - **Confusion and/or apathy** - perhaps you are feeling complete confusion or a lack of interest so far as you have just dragged yourself through the homework assignments so far out of a sense of duty or guilt. This too is a reasonable state of mind, especially if this is your first experience with software development and coding. It might all feel a bit weird and alien to you: this is perfectly normal. Like learning any deep skill, there's a lot to take in and early on you might be doing stuff that doesn't really seem to make sense. I'd encourage you to stick it out. Discuss with me privately, post an [issue](https://github.com/Project-Vulcan/Express-Accounts-React-Native/issues) or look for help on [Stack Overflow](https://stackoverflow.com/). If apathy and a lack of interest/enjoyment of this work is what you are feeling then try to just see software development as a _means to an end_. Like creating a great artwork or running a marathon, the _getting there_ can be a real struggle, but the achievement at the end can be extremely rewarding.
 
+In this assignment, we will cover two concepts:
 
+1. **State** - this is a means of temporarily storing user data with the app. This could be things like user preferences and other details. I like to this of _state_ as like the short-term memory of the app.
+2. **Conditional styling** - changing the formatting and appearance of the components within the app depending on how the user interacts with it, or their preferences. So far, the style of our app has been _static_: we define it and it stays that way.
 
-Placeholder page for:
+As you can imagine, these two concepts are very related. In fact, the latter is largely dependent on the existence of the first. In this assignment we will go through them sequentially.
 
-1. State
-2. Conditional formatting
+# Git Checkout
+
+In the first few homework assignments, we developed a simple app and made some changes before you committed these changes to the remote repository. In [assignment 4](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-4:-Placement,-margins-and-padding) we overwrote most of those changes and made a very different app. As I recommended in the [summary of the last assignment](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-4:-Placement,-margins-and-padding#summary), I strongly recommend saving your charges at this point by making a [Git commit](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#git-commit) as we discussed how to do in homework assignment 3. Once you've done that, we need to go back to how the app was at the [end of homework assignment 3](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#summary). Don't worry if you didn't do the Advanced bit. Now, we could just go and copy & paste some code from the repository pages, but this is actually a great opportunity to learn how to _checkout_ an earlier commit. So lets do that.
+
