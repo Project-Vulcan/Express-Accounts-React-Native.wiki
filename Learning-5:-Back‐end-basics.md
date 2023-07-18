@@ -13,7 +13,7 @@ In this assignment, we will cover two concepts:
 1. **State** - this is a means of temporarily storing user data with the app. This could be things like user preferences and other details. I like to this of _state_ as like the short-term memory of the app.
 2. **Conditional styling** - changing the formatting and appearance of the components within the app depending on how the user interacts with it, or their preferences. So far, the style of our app has been _static_: we define it and it stays that way.
 
-As you can imagine, these two concepts are very related. In fact, the latter is largely dependent on the existence of the first. In this assignment we will go through them sequentially.
+As you can imagine, these two concepts are very related. In fact, the latter is largely dependent on the existence of the first. In this assignment we will go through them sequentially. If you spent some time looking at the [code from the last assignment](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/Learning4/PlacementApp.js), you might recognise a few of the features from this homework.
 
 # Git Checkout
 
@@ -66,7 +66,7 @@ Remember that each style definition block needs to be separated by a comma (`,`)
 
 Don't worry if it isn't exactly the same, as long as you can clearly see the difference between the `<Text>` component and the surrounding `<View>`.
 
-# State
+# Defining the initial state
 
 As I mentioned in the introduction, [state](https://www.geeksforgeeks.org/react-native-state/) is kinda like the short-term memory of our app. In most apps that we use day-to-day, rarely do they remain static. We might enter information, press buttons and so on. We want to store this information so it can have a persistent effect. This is where state comes in.
 
@@ -88,7 +88,21 @@ It currently has a value of `Home!`. Lets instead use the `message` _constant_ t
 
 `<Text style={styles.textboxOn}>{message}</Text>`
 
-Here, the curly brackets (`{}`) indicate that we want to use a value defined within our app's code. 
+Here, the curly brackets (`{}`) indicate that we want to use a value defined within our app's code. Refresh the app on your device and you should see that the text in the box at the centre of the screen has now changed. You could now change the text within your `useState` to change the text. Have a mess around with it!
+
+# Changing the state
+
+So far, we have defined the initial state of one _constant_ of our app. How do we dynamically change it within the app? To do this, we must define an `onPress` condition for our `<Text>` component. In effect, we are saying what we want to happen when an user presses the text. We want to tell it to change the value of `message` to something else - in this case, lets set it to "Goodbye!" (but you can choose whatever you want). Your `<Text>` component should look like this:
+
+`<Text style={styles.textboxOn} onPress={() => setMessage("Goodbye!")}>{message}</Text>`
+
+Now, refresh your app on your device and try pressing the textbox - you should see it change! You've officially stored data within the app and dynamically changed it. 
+
+# Style dependent on state
+
+So now you're able to change the state within your app, how about we use it for something more exciting?
+
+
 
   
  
