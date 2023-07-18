@@ -8,12 +8,12 @@ In this homework, we will be moving towards the back-end of software development
 
 - **Confusion and/or apathy** - perhaps you are feeling complete confusion or a lack of interest so far as you have just dragged yourself through the homework assignments so far out of a sense of duty or guilt. This too is a reasonable state of mind, especially if this is your first experience with software development and coding. It might all feel a bit weird and alien to you: this is perfectly normal. Like learning any deep skill, there's a lot to take in and early on you might be doing stuff that doesn't really seem to make sense. I'd encourage you to stick it out. Discuss with me privately, post an [issue](https://github.com/Project-Vulcan/Express-Accounts-React-Native/issues) or look for help on [Stack Overflow](https://stackoverflow.com/). If apathy and a lack of interest/enjoyment of this work is what you are feeling then try to just see software development as a _means to an end_. Like creating a great artwork or running a marathon, the _getting there_ can be a real struggle, but the achievement at the end can be extremely rewarding.
 
-In this assignment, we will cover two concepts:
+In this assignment and the next, we will cover two concepts:
 
 1. **State** - this is a means of temporarily storing user data with the app. This could be things like user preferences and other details. I like to this of _state_ as like the short-term memory of the app.
 2. **Conditional styling** - changing the formatting and appearance of the components within the app depending on how the user interacts with it, or their preferences. So far, the style of our app has been _static_: we define it and it stays that way.
 
-As you can imagine, these two concepts are very related. In fact, the latter is largely dependent on the existence of the first. In this assignment we will go through them sequentially. If you spent some time looking at the [code from the last assignment](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/HomeworkFiles/Learning4/PlacementApp.js), you might recognise a few of the features from this homework.
+As you can imagine, these two concepts are very related. In fact, the latter is largely dependent on the existence of the first. In this assignment we will focus on **state** with this leading into **conditional styling** in the next assignment.
 
 # Git Checkout
 
@@ -97,62 +97,6 @@ So far, we have defined the initial state of one _constant_ of our app. How do w
 `<Text style={styles.textboxOn} onPress={() => setMessage("Goodbye!")}>{message}</Text>`
 
 Now, refresh your app on your device and try pressing the textbox - you should see it change! You've officially stored data within the app and dynamically changed it. 
-
-# Style dependent on state
-
-So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
-
-```
-textboxOff: {
-      marginTop: 16,
-      paddingVertical: 8,
-      paddingHorizontal: 5,
-      borderWidth: 2,
-      borderColor: '#000000',
-      borderRadius: 6,
-      backgroundColor: '#ff6347',
-      color: '#C0F20A',
-      textAlign: 'center',
-      fontSize: 30,
-      fontWeight: 'bold',
-    },
-
-```
-
-As you can see, there are only a few small changes from `textboxOn`.
-
-Now, we are going to define two constants that represent alternate versions of our `<Text>` component. Put these two lines of code just below the `function HomeScreen() {` declaration:
-
-```
-const offText = <Text style={styles.textboxOff} onPress={() => toggleButton(0)}>Off</Text>
-const onText = <Text style={styles.textboxOn} onPress={() => toggleButton(1)}>On</Text>
-```
-You can see the _onPress_ condition that we discussed previously. In this case, we are saying that we want a function called `toggleButton` to be called with an argument of either `0` or `1`.
-
-We want to set a _default_ selection of these two values in our app _state_ by placing this line of code below the two above:
-
-`const [button, setButton] = useState(offText);`
-
-As you can see, we have set the initial state to `offText` in a property we are calling `button`. We can change this using the `setButton` function.
-
- You then want to replace the `<Text>` component definition with the property we just defined (`button`). Remove the corresponding line (`<Text style={styles.textboxOn}>Home!</Text>`) and replace it with `{button}` as shown below:
-
-```
-  return (
-    <View style={styles.homeScreen}>
-      {button}
-    </View>
-  );
-
-```
-Refresh the app and you should see the _off_ button highlighted in red. At this point, you could try changing `useState(offText)` to `useState(onText)` and seeing what affect that has on the app. What we want is the ability to toggle between the _on_ and _off_ states by a touch of the text - essentially a toggle button.
-
-# The if statement
-
-To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. In the words of Seymour Skinner from the Simpsons, an _if_ statement simply means to do something if a condition is met. 
-
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/00b03ee1-1bbf-48f9-ade0-f05561bdd561)
-
 
 
  
