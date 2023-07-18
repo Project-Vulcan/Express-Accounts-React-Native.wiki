@@ -1,6 +1,8 @@
 # Style dependent on state
 
-So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
+In the [last homework](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-5:-Back%E2%80%90end-basics) we learned how to change the state within an app. We are now able to to store information and dynamically change things accordingly.
+
+How about we use **state*  for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
 
 ```
 textboxOff: {
