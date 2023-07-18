@@ -55,4 +55,7 @@ To be able to do _conditional_ processes such as what we intend to do, we must i
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/00b03ee1-1bbf-48f9-ade0-f05561bdd561)
 
+If we want to add the function of switching the style of the text button between _on_ and _off_ styling, we have two situations (or states) the app could be in:
 
+1. The text button is set to _off_. Pressing the button should switch it to _on_ (this is the default state of the app currently) 
+2. The text button is set to _on_. Pressing the button should switch it to _off_ (the condition that should follow pressing the button in 1.)
