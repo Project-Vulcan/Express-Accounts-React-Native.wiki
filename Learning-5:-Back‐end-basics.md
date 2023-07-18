@@ -38,4 +38,65 @@ We want to go back to the second commit. Every commit has a unique code which I 
 
 `git checkout <commit code>`
 
-Replace `<commit code>` with your copy & pasted commit code as explained above. Once you have entered this, you should see a message explaining what has just happened. Take a look at `App.js` and you'll see it looks exactly as it did back in homework assignment 3. Well done, you just learned a very important skill
+Replace `<commit code>` with your copy & pasted commit code as explained above. Once you have entered this, you should see a message explaining what has just happened. Take a look at `App.js` and you'll see it looks exactly as it did back in homework assignment 3. Well done, you just learned a very important skill!
+
+# Adding style to the text box
+
+If you completed the [advanced challenge](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-3:-More-on-the-front%E2%80%90end-(and-more)#advanced-challenge) in homework assignment 3, you can skip to the next session. If not, read on. 
+
+Go into `styles.js` and add the following style definition:
+
+```
+     textboxOn: {
+      marginTop: 16,
+      paddingVertical: 8,
+      borderWidth: 4,
+      borderColor: '#20232a',
+      borderRadius: 6,
+      backgroundColor: '#00FF00',
+      color: '#20232a',
+      textAlign: 'center',
+      fontSize: 30,
+      fontWeight: 'bold',
+    },
+```
+Remember that each style definition block needs to be separated by a comma (`,`). Now go back to `App.js` and take a look at the `<Text>` component definition within the `HomeScreen` function that should be around line 10. We need to add a reference to the style definition we just made in `styles.js`. See if you can figure out how to do this yourself, but you can check against line 10 of my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/2605f51bfbf3d57cfafa89e48657ebecb4b815b7/Learning5/App.js#L10). If all has gone well, your app should now look like this.
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/2a0cb2e4-d054-41fc-b2c2-4b8a124fb5ad)
+
+Don't worry if it isn't exactly the same, as long as you can clearly see the difference between the `<Text>` component and the surrounding `<View>`.
+
+# State
+
+As I mentioned in the introduction, [state](https://www.geeksforgeeks.org/react-native-state/) is kinda like the short-term memory of our app. In most apps that we use day-to-day, rarely do they remain static. We might enter information, press buttons and so on. We want to store this information so it can have a persistent effect. This is where state comes in.
+
+The first thing we need to do is import the _useState_ function which we'll add to our import statements. Add the following as the last line of your imports (should be around line 6):
+
+`import { useState } from 'react';`
+
+Next, we need to add the following line of code within the `HomeScreen` function:
+
+`const [message, setMessage] = useState("Hello!");`
+
+It should be on a blank line after the `{` opening the `HomeScreen` function and before the line containing the `return` statement. In this line of code we are defining a _constant_ (`const`) called _message_ and a function to change this called _setMessage_. We are setting the initial state to a value of "Hello!". 
+
+Do you see words between the opening (`<Text>`) and closing (`</Text>`) statements?
+
+`<Text style={styles.textboxOn}>Home!</Text>`
+
+It currently has a value of `Home!`. Lets instead use the `message` _constant_ to define the value that the `<Text>` component displays. Change this line to as follows:
+
+`<Text style={styles.textboxOn}>{message}</Text>`
+
+Here, the curly brackets (`{}`) indicate that we want to use a value defined within our app's code. 
+
+  
+ 
+
+ 
+
+
+
+
+
+ 
