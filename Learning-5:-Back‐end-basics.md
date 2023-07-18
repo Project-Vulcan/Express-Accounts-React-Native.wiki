@@ -62,7 +62,7 @@ Go into `styles.js` and add the following style definition:
 ```
 Remember that each style definition block needs to be separated by a comma (`,`). Now go back to `App.js` and take a look at the `<Text>` component definition within the `HomeScreen` function that should be around line 10. We need to add a reference to the style definition we just made in `styles.js`. See if you can figure out how to do this yourself, but you can check against line 10 of my version [here](https://github.com/Project-Vulcan/Express-Accounts-React-Native/blob/2605f51bfbf3d57cfafa89e48657ebecb4b815b7/Learning5/App.js#L10). If all has gone well, your app should now look like this.
 
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/2a0cb2e4-d054-41fc-b2c2-4b8a124fb5ad)
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/2a0cb2e4-d054-41fc-b2c2-4b8a124fb5ad" width="250" height="400">
 
 Don't worry if it isn't exactly the same, as long as you can clearly see the difference between the `<Text>` component and the surrounding `<View>`.
 
