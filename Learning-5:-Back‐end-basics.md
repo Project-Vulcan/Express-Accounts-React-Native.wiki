@@ -100,7 +100,24 @@ Now, refresh your app on your device and try pressing the textbox - you should s
 
 # Style dependent on state
 
-So now you're able to change the state within your app, how about we use it for something more exciting?
+So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state.
+
+```
+textboxOff: {
+      marginTop: 16,
+      paddingVertical: 8,
+      paddingHorizontal: 5,
+      borderWidth: 2,
+      borderColor: '#000000',
+      borderRadius: 6,
+      backgroundColor: '#ff6347',
+      color: '#C0F20A',
+      textAlign: 'center',
+      fontSize: 30,
+      fontWeight: 'bold',
+    },
+
+```
 
 
 
