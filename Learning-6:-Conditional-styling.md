@@ -26,10 +26,10 @@ As you can see, there are only a few small changes from `textboxOn`.
 Now, we are going to define two constants that represent alternate versions of our `<Text>` component. Put these two lines of code just below the `function HomeScreen() {` declaration:
 
 ```
-const offText = <Text style={styles.textboxOff} onPress={() => toggleButton(0)}>Off</Text>
-const onText = <Text style={styles.textboxOn} onPress={() => toggleButton(1)}>On</Text>
+  const offText = <Text style={styles.textboxOff} onPress={() => toggleButton(1)}>Off</Text>
+  const onText = <Text style={styles.textboxOn} onPress={() => toggleButton(2)}>On</Text>
 ```
-You can see the _onPress_ condition that we discussed previously. In this case, we are saying that we want a function called `toggleButton` to be called with an argument of either `0` or `1`.
+You can see the _onPress_ condition that we discussed previously. In this case, we are saying that we want a function called `toggleButton` to be called with an argument of either `1` or `2`. As we'll see below, these arguments could have been anything (as long as they are different to each other).
 
 We want to set a _default_ selection of these two values in our app _state_ by placing this line of code below the two above:
 
@@ -37,7 +37,7 @@ We want to set a _default_ selection of these two values in our app _state_ by p
 
 As you can see, we have set the initial state to `offText` in a property we are calling `button`. We can change this using the `setButton` function.
 
- You then want to replace the `<Text>` component definition with the property we just defined (`button`). Remove the corresponding line (`<Text style={styles.textboxOn}>Home!</Text>`) and replace it with `{button}` as shown below:
+You then want to replace the `<Text>` component definition with the property we just defined (`button`). Remove the corresponding line (`<Text style={styles.textboxOn}>Home!</Text>`) and replace it with `{button}` as shown below:
 
 ```
   return (
@@ -59,3 +59,6 @@ If we want to add the function of switching the style of the text button between
 
 1. The text button is set to _off_. Pressing the button should switch it to _on_ (this is the default state of the app currently) 
 2. The text button is set to _on_. Pressing the button should switch it to _off_ (the condition that should follow pressing the button in 1.)
+
+<img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/dfcaac6c-557e-4ff2-9171-98a3ce05de67" width="550" height="400">
+
