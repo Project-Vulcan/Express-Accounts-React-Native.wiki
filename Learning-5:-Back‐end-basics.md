@@ -100,7 +100,7 @@ Now, refresh your app on your device and try pressing the textbox - you should s
 
 # Style dependent on state
 
-So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state.
+So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
 
 ```
 textboxOff: {
@@ -119,7 +119,11 @@ textboxOff: {
 
 ```
 
+As you can see, there are only a few small changes from `textboxOn`.
 
+# The if statement
+
+To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. As you can imagine, 
 
   
  
