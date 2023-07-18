@@ -1,0 +1,56 @@
+# Style dependent on state
+
+So now you're able to change the state within your app, how about we use it for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
+
+```
+textboxOff: {
+      marginTop: 16,
+      paddingVertical: 8,
+      paddingHorizontal: 5,
+      borderWidth: 2,
+      borderColor: '#000000',
+      borderRadius: 6,
+      backgroundColor: '#ff6347',
+      color: '#C0F20A',
+      textAlign: 'center',
+      fontSize: 30,
+      fontWeight: 'bold',
+    },
+
+```
+
+As you can see, there are only a few small changes from `textboxOn`.
+
+Now, we are going to define two constants that represent alternate versions of our `<Text>` component. Put these two lines of code just below the `function HomeScreen() {` declaration:
+
+```
+const offText = <Text style={styles.textboxOff} onPress={() => toggleButton(0)}>Off</Text>
+const onText = <Text style={styles.textboxOn} onPress={() => toggleButton(1)}>On</Text>
+```
+You can see the _onPress_ condition that we discussed previously. In this case, we are saying that we want a function called `toggleButton` to be called with an argument of either `0` or `1`.
+
+We want to set a _default_ selection of these two values in our app _state_ by placing this line of code below the two above:
+
+`const [button, setButton] = useState(offText);`
+
+As you can see, we have set the initial state to `offText` in a property we are calling `button`. We can change this using the `setButton` function.
+
+ You then want to replace the `<Text>` component definition with the property we just defined (`button`). Remove the corresponding line (`<Text style={styles.textboxOn}>Home!</Text>`) and replace it with `{button}` as shown below:
+
+```
+  return (
+    <View style={styles.homeScreen}>
+      {button}
+    </View>
+  );
+
+```
+Refresh the app and you should see the _off_ button highlighted in red. At this point, you could try changing `useState(offText)` to `useState(onText)` and seeing what affect that has on the app. What we want is the ability to toggle between the _on_ and _off_ states by a touch of the text - essentially a toggle button.
+
+# The if statement
+
+To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. In the words of Seymour Skinner from the Simpsons, an _if_ statement simply means to do something if a condition is met. 
+
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/00b03ee1-1bbf-48f9-ade0-f05561bdd561)
+
+
