@@ -123,9 +123,10 @@ As you can see, there are only a few small changes from `textboxOn`.
 
 # The if statement
 
-To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. As you can imagine, 
+To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. In the words of Seymour Skinner from the Simpsons, an _if_ statement simply means to do something if a condition is met. 
 
-  
+![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/00b03ee1-1bbf-48f9-ade0-f05561bdd561)
+
  
 
  
