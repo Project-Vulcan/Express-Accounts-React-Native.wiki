@@ -57,6 +57,8 @@ Refresh the app and you should see the _off_ button highlighted in red. Pressing
 
 # Summary
 
-Congratulations! You have just created an _interactive_ app. 
+Congratulations! You have just created an _interactive_ app. I am going to make my usual reminder to *make a git commit* here. 
+
+At this point, you are on the cusp of gaining the skills needed to make a fully-fledged app. In fact, you could probably make a fairly simple app with the skills you have right now. If you have an idea in mind, why not go ahead and give it a try? Make a new branch in the repository (or even create a repository of your own) and follow the steps from [homework assignment 1](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-1:-Creating-a-Basic-React-Native-JS-App). Then, just try out some various things you've learned during the series. Don't forget to make regular commits so you can always _checkout_ and earlier commit if something goes wrong.
 
 In the next assignment we will use **state* for something more involved. See you there!
