@@ -34,3 +34,4 @@ You can learn how to build this app from scratch by following these homework ass
 
 [Lesson 5 - Back-end basics](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-5:-Back%E2%80%90end-basics)
 
+[Lesson 6 - Conditional styling](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-6:-Conditional-styling)
