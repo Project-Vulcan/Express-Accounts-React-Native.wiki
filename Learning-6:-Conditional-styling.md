@@ -1,8 +1,12 @@
-# Style dependent on state
+# Introduction
 
 In the [last homework](https://github.com/Project-Vulcan/Express-Accounts-React-Native/wiki/Learning-5:-Back%E2%80%90end-basics) we learned how to change the state within an app. We are now able to to store information and dynamically change things accordingly.
 
-How about we use **state*  for something more exciting? Lets change the style definition based on state. Lets start by making another style definition within `styles.js`. Copy & paste the following:
+How about we use **state*  for something more exciting? Lets change the style definition based on state. 
+
+# Style dependent on state
+
+Lets start by making another style definition within `styles.js`. Copy & paste the following:
 
 ```
 textboxOff: {
@@ -47,17 +51,12 @@ You then want to replace the `<Text>` component definition with the property we 
   );
 
 ```
-Refresh the app and you should see the _off_ button highlighted in red. At this point, you could try changing `useState(offText)` to `useState(onText)` and seeing what affect that has on the app. What we want is the ability to toggle between the _on_ and _off_ states by a touch of the text - essentially a toggle button.
-
-# Switching 
-
-If we want to add the function of switching the style of the text button between _on_ and _off_ styling, we have two situations (or states) the app could be in:
-
-1. The text button is set to _off_. Pressing the button should switch it to _on_ (this is the default state of the app currently) 
-2. The text button is set to _on_. Pressing the button should switch it to _off_ (the condition that should follow pressing the button in 1.)
-
-I've represented these two states in the two screenshots below. State `1` is on the left, state `2` is on the right. Pressing either "button" should switch to the other. I place "button" in inverted commas because it is not _technically_ a [button](https://reactnative.dev/docs/button) in an official sense (we'll talk about this more in a later homework).
+Refresh the app and you should see the _off_ button highlighted in red. Pressing the "button" should switch to the _on_ style, which if pressed returns us to the _off_ configuration. I place "button" in inverted commas because it is not _technically_ a [button](https://reactnative.dev/docs/button) in an official sense (we'll talk about this more in a later homework).
 
 <img src="https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/dfcaac6c-557e-4ff2-9171-98a3ce05de67" width="550" height="400">
 
+# Summary
 
+Congratulations! You have just created an _interactive_ app. 
+
+In the next assignment we will use **state* for something more involved. See you there!
