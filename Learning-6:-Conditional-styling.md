@@ -49,11 +49,7 @@ You then want to replace the `<Text>` component definition with the property we 
 ```
 Refresh the app and you should see the _off_ button highlighted in red. At this point, you could try changing `useState(offText)` to `useState(onText)` and seeing what affect that has on the app. What we want is the ability to toggle between the _on_ and _off_ states by a touch of the text - essentially a toggle button.
 
-# The if statement
-
-To be able to do _conditional_ processes such as what we intend to do, we must introduce the _if statement_. In the words of Seymour Skinner from the Simpsons, an _if_ statement simply means to do something if a condition is met. 
-
-![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/137906658/00b03ee1-1bbf-48f9-ade0-f05561bdd561)
+# Switching 
 
 If we want to add the function of switching the style of the text button between _on_ and _off_ styling, we have two situations (or states) the app could be in:
 
