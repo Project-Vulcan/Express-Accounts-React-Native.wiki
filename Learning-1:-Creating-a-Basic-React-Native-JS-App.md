@@ -8,7 +8,7 @@ Eventually, we will deploy our app to the Android or Apple store and you'll be a
 
 # Create your Branch
 
-Like most [Git](https://en.wikipedia.org/wiki/Git) projects, this one will be split into multiple parallel [branches](https://en.wikipedia.org/wiki/Branching_(version_control)). More on branches [here](https://github.com/dubway420/express-accounts-native/issues/7). You now need to create your own branch to work on during this tutorial. Head over to the [branches page(https://github.com/Project-Vulcan/Express-Accounts-React-Native/branches) page for this repository and click the green**New Branch** button in the top right hand corner (highted in red). Put something memorable as the branch name (your own name is fine) and ensure that _Homework_ is the source, then click **create new branch**.
+Like most [Git](https://en.wikipedia.org/wiki/Git) projects, this one will be split into multiple parallel [branches](https://en.wikipedia.org/wiki/Branching_(version_control)). More on branches [here](https://github.com/dubway420/express-accounts-native/issues/7). You now need to create your own branch to work on during this tutorial. Head over to the [branches page](https://github.com/Project-Vulcan/Express-Accounts-React-Native/branches) page for this repository and click the green**New Branch** button in the top right hand corner (highted in red). Put something memorable as the branch name (your own name is fine) and ensure that _Homework_ is the source, then click **create new branch**.
 
 ![image](https://github.com/Project-Vulcan/Express-Accounts-React-Native/assets/43721202/8daa3ab5-d5e0-4802-ad66-005095ed9296)
 
