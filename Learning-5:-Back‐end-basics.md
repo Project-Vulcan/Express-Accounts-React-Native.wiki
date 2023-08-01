@@ -98,6 +98,12 @@ So far, we have defined the initial state of one _constant_ of our app. How do w
 
 Now, refresh your app on your device and try pressing the textbox - you should see it change! You've officially stored data within the app and dynamically changed it. 
 
+# Branching and committing 
+
+Early in this homework, we checked out an earlier commit in the timeline of our app, essentially we went back in 
+
+I think [this scene](https://youtu.be/GfmdW3hiu8w?t=42) in the film Back to the Future II (1989) sums it up 
+
 
  
 
