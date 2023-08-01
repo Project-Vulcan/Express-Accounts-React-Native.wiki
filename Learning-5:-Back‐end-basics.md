@@ -100,9 +100,20 @@ Now, refresh your app on your device and try pressing the textbox - you should s
 
 # Branching and committing 
 
-Early in this homework, we checked out an earlier commit in the timeline of our app, essentially we went back in 
+Early in this homework, we checked out an earlier commit in the timeline of our app, essentially we went back in time to an earlier point in our git history. At this point, we are essentially on an orphaned, parallel timeline of our branch. I think [this scene](https://youtu.be/GfmdW3hiu8w?t=42) in the film [Back to the Future II](https://www.imdb.com/title/tt0096874/) (1989) sums it up. What we need to do now is solidify our parallel path. For now, we will create a **new branch** to store our parallel changes. Use the following command:
 
-I think [this scene](https://youtu.be/GfmdW3hiu8w?t=42) in the film Back to the Future II (1989) sums it up 
+`git switch -c <New-Branch-Name>`
+
+Replace <New-Branch-Name> with whatever you want to call your new branch - it can be anything other than your previous branch name or the name of any other [branch](https://github.com/Project-Vulcan/Express-Accounts-React-Native/branches) currently within the project. Once you've entered the above command, you can head over to the Source Control tab and add the files you've been working on to the tracker (should be `App.js` and `styles.js`). Then just enter a commit message and sync as before. In a later homework, we'll learn how to merge the changes back into the other branch.
+
+# Summary
+
+And that's it for today's lesson. You've learned two main things:
+
+1. You've taken a big step into the fundamentals of back-end development in the way of accessing and changing the state i.e. the short-term memory of the app.
+2. You've developed your knowledge of Git by checking out an earlier commit and creating a new branch to make parallel changes. 
+
+Thanks and see you in the next one.
 
 
  
